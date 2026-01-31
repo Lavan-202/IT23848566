@@ -1,0 +1,29 @@
+{
+  "name": "thanglish-to-tamil-automation",
+  "version": "1.0.0",
+  "description": "ITPM Assignment 1 - Thanglish to Tamil Transliteration Automation using Playwright",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:positive": "npx playwright test tests/positive-functional.spec.js",
+    "test:negative": "npx playwright test tests/negative-functional.spec.js",
+    "test:ui": "npx playwright test tests/ui.spec.js",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "report": "npx playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "thanglish",
+    "tamil",
+    "transliteration"
+  ],
+  "author": "IT23848566",
+  "license": "ISC",
+  "dependencies": {
+    "@playwright/test": "^1.58.1",
+    "xlsx": "^0.18.5"
+  }
+}
